@@ -1,0 +1,4 @@
+components/djlink_gui/fonts/*.c text eol=lf
+assets/fonts/**/*.json text eol=lf
+assets/fonts/**/*.otf binary
+assets/fonts/**/OFL.txt text eol=lf

@@ -1,0 +1,21 @@
+dependencies:
+  espressif/esp_codec_dev:
+    version: "==1.6.1"
+    rules:
+      - if: "target == esp32s31"
+  espressif/esp_lcd_co5300:
+    version: "==2.2.0"
+  espressif/esp_lcd_touch_cst9220:
+    version: "==0.1.1"
+  lvgl/lvgl:
+    version: "==9.5.0"
+  espressif/esp_audio_codec:
+    version: "==2.6.2"
+    rules:
+      - if: "target == esp32s31"
+  espressif/esp_tinyusb:
+    version: "==3.0.0"
+    rules:
+      - if: "target == esp32s31"
+  espressif/spi_nand_flash:
+    version: "==1.4.4"

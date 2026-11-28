@@ -1,0 +1,5 @@
+menu "Mosaico load diagnostics"
+config DJLINK_LOAD_DIAGNOSTICS
+    bool "Collect track LOAD timing (loader task only)"
+    default n
+endmenu

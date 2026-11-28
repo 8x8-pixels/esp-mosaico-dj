@@ -1,0 +1,10 @@
+menu "DJ Link storage"
+
+config DJLINK_STORAGE_FORMAT_ON_BOOT
+    bool "Format NAND FatFS when mount fails"
+    default n
+    help
+        Destructive provisioning option for the dedicated storage-format build only.
+        Never enable this in normal DJ firmware.
+
+endmenu

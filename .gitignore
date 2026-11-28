@@ -1,0 +1,12 @@
+/build/
+**/managed_components/
+**/sdkconfig
+**/sdkconfig.old
+.local/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+!.env.example

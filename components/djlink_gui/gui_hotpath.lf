@@ -1,0 +1,9 @@
+[mapping:gui_lvgl_hotpath]
+archive: liblvgl__lvgl.a
+entries:
+    lv_draw_rect:lv_draw_rect (noflash)
+    lv_obj_draw:lv_obj_init_draw_rect_dsc (noflash)
+    lv_refr:lv_display_refr_timer (noflash)
+    lv_draw_sw_fill:lv_draw_sw_fill (noflash)
+    lv_draw_sw_border:lv_draw_sw_border (noflash)
+    lv_draw:lv_draw_dispatch_layer (noflash)
