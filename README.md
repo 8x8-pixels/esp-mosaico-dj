@@ -1,5 +1,8 @@
 # ESP Mosaico DJ
 
+<img width="2174" height="1631" alt="image" src="https://github.com/user-attachments/assets/0a29aa12-1a16-4536-9926-cd4e63b89db3" />
+
+
 ESP-Mosaico（ESP32-S31）で動く、組込みDJ Deckアプリ。
 BLEを使って複数Deck間で時刻とBeatを同期する。
 
