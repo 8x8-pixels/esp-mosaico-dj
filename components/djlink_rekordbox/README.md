@@ -1,7 +1,7 @@
 # Rekordbox parser port
 
-Source: Pajoniiir, commit `5f41df1bfec994e325ec1ccdd4b3ebf4ad88061e`,
-`C:\home\Project\Pajoniiir` (read-only reference), imported 2026-10-30.
+Source: [Pajoniiir](https://github.com/dvucinozd/Pajoniiir), commit `5f41df1bfec994e325ec1ccdd4b3ebf4ad88061e`,
+imported 2026-10-30.
 The donor MIT notice is retained in [LICENSE](LICENSE).
 
 | Local file | Donor file |

@@ -32,6 +32,7 @@ BLEを使って複数Deck間で時刻とBeatを同期する。
 
 [Apache License 2.0](LICENSE)
 
-同梱フォントは個別のライセンスに従う。
+同梱物のうち次は個別のライセンスに従う。
 
 - `assets/fonts/noto-sans-jp/`: SIL Open Font License 1.1（[OFL.txt](assets/fonts/noto-sans-jp/OFL.txt)）
+- `components/djlink_rekordbox/`: MIT（[LICENSE](components/djlink_rekordbox/LICENSE)）。rekordbox の PDB/ANLZ パーサーは [Pajoniiir](https://github.com/dvucinozd/Pajoniiir) からの移植
